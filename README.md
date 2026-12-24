@@ -8,6 +8,11 @@ Nanopore sequencers produce noisy current traces, and turning them into a clean 
 2. Segment the cleaned trace into flat levels with change-point detection (ruptures).
 3. Check the recovered levels against the known change points in simulated traces.
 
+## Results
+
+We started by plotting a raw current trace for one of the reads:
+![Raw trace of one read, with current in picoamps against time in seconds](figures/raw_trace.png)
+
 ## Setup
 
 Requires [uv](https://docs.astral.sh/uv/).

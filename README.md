@@ -4,9 +4,8 @@ Nanopore sequencers produce noisy current traces, and turning them into a clean 
 
 ## Approach
 
-1. Denoise the trace with a discrete wavelet transform (Haar), soft-thresholding the detail coefficients with a universal threshold.
+1. Denoise the renormalised trace with a discrete wavelet transform (Haar), soft-thresholding the detail coefficients with a universal threshold.
 2. Segment the cleaned trace into flat levels with change-point detection (ruptures).
-3. Check the recovered levels against the known change points in simulated traces.
 
 ## Results
 

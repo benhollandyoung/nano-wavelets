@@ -21,6 +21,10 @@ After using wavelet shrinkage with a non-decimated wavelet transform we obtain a
 We then use change-point detection in ruptures to detect flat levels, though this was very naive and required an extra x1000 in the penalty to give reasonable results. See the following final plot:
 ![Overlay of segment/level estimation with denoised normalised trace of one read, with denoised normalised current against time in seconds](figures/denoised_levels_trace.png)
 
+The current setup detects around 79 levels, we used a penalty factor of 1000 with a minimum segment size of 10 and a jump parameter of 1. We also used soft thresholding for the wavelet shrinkage. This setup has many limitations: it is very simple, it only uses one read with no ground truth, the thresholds are picked by hand. 
+
+We used pytest to check that the change-point detection does indeed pick up changes.
+
 ## Future work
 Use this model with a level lookup table to acquire predictions of the bases and compare to other models. 
 

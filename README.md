@@ -18,6 +18,12 @@ We then plotted a normalised version of this current trace using median and medi
 After using wavelet shrinkage with a non-decimated wavelet transform we obtain a denoised version of the normalised trace current:
 ![Overlay of denoised and non-denoised normalised trace of one read, with denoised normalised current against time in seconds](figures/denoised_trace.png)
 
+We then use change-point detection in ruptures to detect flat levels, though this was very naive and required an extra x1000 in the penalty to give reasonable results. See the following final plot:
+![Overlay of segment/level estimation with denoised normalised trace of one read, with denoised normalised current against time in seconds](figures/denoised_levels_trace.png)
+
+## Future work
+Use this model with a level lookup table to acquire predictions of the bases and compare to other models. 
+
 
 ## Setup
 

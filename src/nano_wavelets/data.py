@@ -1,3 +1,4 @@
+"""Import data into Python classes"""
 from pathlib import Path
 from typing import NamedTuple
 
